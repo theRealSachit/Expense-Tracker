@@ -1,0 +1,414 @@
+{
+  "reconciliation_all_months_matched": true,
+  "months_reconciled": 12,
+  "total_fact_rows": 703,
+  "total_net_spend": 64294.68,
+  "total_gross_spend": 65639.47,
+  "total_refunds": 1344.79,
+  "budget_checks_evaluated": 120,
+  "breach_count": 23,
+  "warning_count": 47,
+  "ok_count": 50,
+  "breach_details": [
+    {
+      "year_month": "2025-02",
+      "category_name": "Groceries",
+      "net_spend": 1079.48,
+      "budget_amount": 950.0,
+      "utilization_pct": 113.63,
+      "variance_amount": 129.48
+    },
+    {
+      "year_month": "2025-02",
+      "category_name": "Dining & Coffee",
+      "net_spend": 650.43,
+      "budget_amount": 530.0,
+      "utilization_pct": 122.72,
+      "variance_amount": 120.43
+    },
+    {
+      "year_month": "2025-03",
+      "category_name": "Shopping & Retail",
+      "net_spend": 666.74,
+      "budget_amount": 650.0,
+      "utilization_pct": 102.58,
+      "variance_amount": 16.74
+    },
+    {
+      "year_month": "2025-04",
+      "category_name": "Healthcare & Fitness",
+      "net_spend": 337.94,
+      "budget_amount": 275.0,
+      "utilization_pct": 122.89,
+      "variance_amount": 62.94
+    },
+    {
+      "year_month": "2025-05",
+      "category_name": "Groceries",
+      "net_spend": 1097.55,
+      "budget_amount": 950.0,
+      "utilization_pct": 115.53,
+      "variance_amount": 147.55
+    },
+    {
+      "year_month": "2025-05",
+      "category_name": "Dining & Coffee",
+      "net_spend": 1045.02,
+      "budget_amount": 530.0,
+      "utilization_pct": 197.17,
+      "variance_amount": 515.02
+    },
+    {
+      "year_month": "2025-05",
+      "category_name": "Transportation",
+      "net_spend": 357.98,
+      "budget_amount": 330.0,
+      "utilization_pct": 108.48,
+      "variance_amount": 27.98
+    },
+    {
+      "year_month": "2025-07",
+      "category_name": "Utilities & Bills",
+      "net_spend": 353.62,
+      "budget_amount": 295.0,
+      "utilization_pct": 119.87,
+      "variance_amount": 58.62
+    },
+    {
+      "year_month": "2025-07",
+      "category_name": "Healthcare & Fitness",
+      "net_spend": 373.08,
+      "budget_amount": 275.0,
+      "utilization_pct": 135.67,
+      "variance_amount": 98.08
+    },
+    {
+      "year_month": "2025-07",
+      "category_name": "Travel",
+      "net_spend": 631.48,
+      "budget_amount": 450.0,
+      "utilization_pct": 140.33,
+      "variance_amount": 181.48
+    },
+    {
+      "year_month": "2025-08",
+      "category_name": "Groceries",
+      "net_spend": 1067.97,
+      "budget_amount": 950.0,
+      "utilization_pct": 112.42,
+      "variance_amount": 117.97
+    },
+    {
+      "year_month": "2025-08",
+      "category_name": "Utilities & Bills",
+      "net_spend": 344.4,
+      "budget_amount": 295.0,
+      "utilization_pct": 116.75,
+      "variance_amount": 49.4
+    },
+    {
+      "year_month": "2025-10",
+      "category_name": "Shopping & Retail",
+      "net_spend": 802.23,
+      "budget_amount": 650.0,
+      "utilization_pct": 123.42,
+      "variance_amount": 152.23
+    },
+    {
+      "year_month": "2025-10",
+      "category_name": "Healthcare & Fitness",
+      "net_spend": 425.42,
+      "budget_amount": 275.0,
+      "utilization_pct": 154.7,
+      "variance_amount": 150.42
+    },
+    {
+      "year_month": "2025-11",
+      "category_name": "Groceries",
+      "net_spend": 1124.25,
+      "budget_amount": 950.0,
+      "utilization_pct": 118.34,
+      "variance_amount": 174.25
+    },
+    {
+      "year_month": "2025-11",
+      "category_name": "Shopping & Retail",
+      "net_spend": 1043.48,
+      "budget_amount": 650.0,
+      "utilization_pct": 160.54,
+      "variance_amount": 393.48
+    },
+    {
+      "year_month": "2025-11",
+      "category_name": "Healthcare & Fitness",
+      "net_spend": 284.77,
+      "budget_amount": 275.0,
+      "utilization_pct": 103.55,
+      "variance_amount": 9.77
+    },
+    {
+      "year_month": "2025-11",
+      "category_name": "Uncategorised",
+      "net_spend": 122.49,
+      "budget_amount": 110.0,
+      "utilization_pct": 111.35,
+      "variance_amount": 12.49
+    },
+    {
+      "year_month": "2025-12",
+      "category_name": "Groceries",
+      "net_spend": 1086.09,
+      "budget_amount": 950.0,
+      "utilization_pct": 114.33,
+      "variance_amount": 136.09
+    },
+    {
+      "year_month": "2025-12",
+      "category_name": "Dining & Coffee",
+      "net_spend": 613.86,
+      "budget_amount": 530.0,
+      "utilization_pct": 115.82,
+      "variance_amount": 83.86
+    },
+    {
+      "year_month": "2025-12",
+      "category_name": "Transportation",
+      "net_spend": 402.8,
+      "budget_amount": 330.0,
+      "utilization_pct": 122.06,
+      "variance_amount": 72.8
+    },
+    {
+      "year_month": "2025-12",
+      "category_name": "Shopping & Retail",
+      "net_spend": 1241.81,
+      "budget_amount": 650.0,
+      "utilization_pct": 191.05,
+      "variance_amount": 591.81
+    },
+    {
+      "year_month": "2025-12",
+      "category_name": "Travel",
+      "net_spend": 692.78,
+      "budget_amount": 450.0,
+      "utilization_pct": 153.95,
+      "variance_amount": 242.78
+    }
+  ],
+  "uncategorised_unique_descriptors": [
+    "ACH WITHDRAWAL #7741",
+    "CARD DEBIT AUTH 00912",
+    "CHECKCARD MISC 8812",
+    "MISC DEBIT MEMO 4412",
+    "POS TXN #99412 UNKN",
+    "UPI-UNKNOWN-3391"
+  ],
+  "cross_month_settlements": [
+    {
+      "txn_month": "2025-01",
+      "post_month": "2025-02",
+      "txn_count": 2,
+      "net_amount": 231.66
+    },
+    {
+      "txn_month": "2025-02",
+      "post_month": "2025-03",
+      "txn_count": 3,
+      "net_amount": 77.13
+    },
+    {
+      "txn_month": "2025-03",
+      "post_month": "2025-04",
+      "txn_count": 4,
+      "net_amount": 156.98
+    },
+    {
+      "txn_month": "2025-04",
+      "post_month": "2025-05",
+      "txn_count": 7,
+      "net_amount": 309.0
+    },
+    {
+      "txn_month": "2025-05",
+      "post_month": "2025-06",
+      "txn_count": 3,
+      "net_amount": 205.68
+    },
+    {
+      "txn_month": "2025-06",
+      "post_month": "2025-07",
+      "txn_count": 5,
+      "net_amount": 399.63
+    },
+    {
+      "txn_month": "2025-07",
+      "post_month": "2025-08",
+      "txn_count": 2,
+      "net_amount": 50.41
+    },
+    {
+      "txn_month": "2025-08",
+      "post_month": "2025-09",
+      "txn_count": 3,
+      "net_amount": 132.43
+    },
+    {
+      "txn_month": "2025-09",
+      "post_month": "2025-10",
+      "txn_count": 4,
+      "net_amount": 204.55
+    },
+    {
+      "txn_month": "2025-10",
+      "post_month": "2025-11",
+      "txn_count": 2,
+      "net_amount": 163.93
+    },
+    {
+      "txn_month": "2025-11",
+      "post_month": "2025-12",
+      "txn_count": 5,
+      "net_amount": 111.17
+    },
+    {
+      "txn_month": "2025-12",
+      "post_month": "2026-01",
+      "txn_count": 3,
+      "net_amount": 180.47
+    }
+  ],
+  "monthly_reconciliation_table": [
+    {
+      "year_month": "2025-01",
+      "source_row_count": 55,
+      "fact_rows": 55,
+      "source_net_total": 4970.19,
+      "fact_gross": 5027.32,
+      "fact_refunds": 57.13,
+      "fact_net": 4970.19,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-02",
+      "source_row_count": 57,
+      "fact_rows": 57,
+      "source_net_total": 5144.97,
+      "fact_gross": 5235.91,
+      "fact_refunds": 90.94,
+      "fact_net": 5144.97,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-03",
+      "source_row_count": 58,
+      "fact_rows": 58,
+      "source_net_total": 5276.27,
+      "fact_gross": 5404.31,
+      "fact_refunds": 128.04,
+      "fact_net": 5276.27,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-04",
+      "source_row_count": 56,
+      "fact_rows": 56,
+      "source_net_total": 4956.62,
+      "fact_gross": 5029.86,
+      "fact_refunds": 73.24,
+      "fact_net": 4956.62,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-05",
+      "source_row_count": 60,
+      "fact_rows": 60,
+      "source_net_total": 5711.37,
+      "fact_gross": 5781.68,
+      "fact_refunds": 70.31,
+      "fact_net": 5711.37,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-06",
+      "source_row_count": 54,
+      "fact_rows": 54,
+      "source_net_total": 4795.47,
+      "fact_gross": 4894.67,
+      "fact_refunds": 99.2,
+      "fact_net": 4795.47,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-07",
+      "source_row_count": 63,
+      "fact_rows": 63,
+      "source_net_total": 5342.87,
+      "fact_gross": 5558.62,
+      "fact_refunds": 215.75,
+      "fact_net": 5342.87,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-08",
+      "source_row_count": 55,
+      "fact_rows": 55,
+      "source_net_total": 5407.87,
+      "fact_gross": 5524.21,
+      "fact_refunds": 116.34,
+      "fact_net": 5407.87,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-09",
+      "source_row_count": 53,
+      "fact_rows": 53,
+      "source_net_total": 4706.32,
+      "fact_gross": 4792.07,
+      "fact_refunds": 85.75,
+      "fact_net": 4706.32,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-10",
+      "source_row_count": 57,
+      "fact_rows": 57,
+      "source_net_total": 5289.14,
+      "fact_gross": 5396.91,
+      "fact_refunds": 107.77,
+      "fact_net": 5289.14,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-11",
+      "source_row_count": 65,
+      "fact_rows": 65,
+      "source_net_total": 5878.59,
+      "fact_gross": 5981.84,
+      "fact_refunds": 103.25,
+      "fact_net": 5878.59,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    },
+    {
+      "year_month": "2025-12",
+      "source_row_count": 70,
+      "fact_rows": 70,
+      "source_net_total": 6815.0,
+      "fact_gross": 7012.07,
+      "fact_refunds": 197.07,
+      "fact_net": 6815.0,
+      "db_vs_source_variance": 0.0,
+      "recon_status": "MATCHED"
+    }
+  ]
+}

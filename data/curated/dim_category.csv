@@ -1,0 +1,11 @@
+category_key,category_name,parent_group,is_discretionary,default_monthly_budget
+1,Housing & Rent,Essential Fixed,N,2200.0
+2,Groceries,Essential Variable,N,950.0
+3,Dining & Coffee,Discretionary,Y,530.0
+4,Transportation,Essential Variable,N,330.0
+5,Utilities & Bills,Essential Fixed,N,295.0
+6,Shopping & Retail,Discretionary,Y,650.0
+7,Healthcare & Fitness,Essential Variable,N,275.0
+8,Entertainment & Subscriptions,Discretionary,Y,140.0
+9,Travel,Discretionary,Y,450.0
+10,Uncategorised,Review Required,Y,110.0

@@ -1,0 +1,123 @@
+/* ============================================================================
+   Personal Expense Tracker & Budget Governance — DAX Measures Library
+   Model Grain: FACT_TRANSACTIONS (1 row per deduplicated transaction)
+   Active Date Relationship: FACT_TRANSACTIONS[txn_date_key] -> DIM_DATE[date_key]
+   Inactive Date Relationship: FACT_TRANSACTIONS[post_date_key] -> DIM_DATE[date_key]
+   ============================================================================ */
+
+// 1. Core Monetary KPIs
+Gross Spend =
+SUM ( FACT_TRANSACTIONS[gross_amount] )
+
+Total Refunds =
+SUM ( FACT_TRANSACTIONS[refund_amount] )
+
+Net Spend =
+SUM ( FACT_TRANSACTIONS[net_amount] )
+
+Transaction Count =
+COUNTROWS ( FACT_TRANSACTIONS )
+
+Refund Count =
+CALCULATE (
+    COUNTROWS ( FACT_TRANSACTIONS ),
+    FACT_TRANSACTIONS[is_refund] = "Y"
+)
+
+Avg Ticket Size =
+DIVIDE ( [Gross Spend], [Transaction Count] - [Refund Count], 0 )
+
+// 2. Role-Playing Posting Date Reconciliation Measure
+Bank Settled Net Spend =
+CALCULATE (
+    [Net Spend],
+    USERELATIONSHIP ( FACT_TRANSACTIONS[post_date_key], DIM_DATE[date_key] )
+)
+
+Settlement Timing Delta =
+[Net Spend] - [Bank Settled Net Spend]
+
+// 3. Budget Governance Measures (Aligned with Oracle PL/SQL PKG_BUDGET_MONITOR)
+Monthly Budget Limit =
+SUM ( BUDGET_LIMITS[budget_amount] )
+
+Budget Variance =
+[Net Spend] - [Monthly Budget Limit]
+
+Budget Utilization % =
+DIVIDE ( [Net Spend], [Monthly Budget Limit], 0 )
+
+Budget Status =
+VAR _Util = [Budget Utilization %]
+VAR _Net  = [Net Spend]
+VAR _Bud  = [Monthly Budget Limit]
+RETURN
+    SWITCH (
+        TRUE (),
+        _Bud <= 0, "NO_BUDGET",
+        _Net > _Bud, "BREACH",
+        _Util >= 0.80, "WARNING",
+        "OK"
+    )
+
+Budget Status Color =
+SWITCH (
+    [Budget Status],
+    "BREACH",  "#DC2626",
+    "WARNING", "#D97706",
+    "OK",      "#16A34A",
+    "#64748B"
+)
+
+Active Breach Count =
+SUMX (
+    SUMMARIZE (
+        BUDGET_LIMITS,
+        BUDGET_LIMITS[year_month],
+        DIM_CATEGORY[category_name]
+    ),
+    IF ( [Net Spend] > [Monthly Budget Limit], 1, 0 )
+)
+
+// 4. Time Intelligence & Trend Measures
+Prev Month Net Spend =
+CALCULATE (
+    [Net Spend],
+    PREVIOUSMONTH ( DIM_DATE[full_date] )
+)
+
+MoM Net Spend Growth % =
+VAR _Prev = [Prev Month Net Spend]
+RETURN
+    IF ( NOT ISBLANK ( _Prev ) && _Prev <> 0, DIVIDE ( [Net Spend] - _Prev, _Prev ), BLANK () )
+
+Rolling 3M Avg Spend =
+AVERAGEX (
+    DATESINPERIOD ( DIM_DATE[full_date], LASTDATE ( DIM_DATE[full_date] ), -3, MONTH ),
+    [Net Spend]
+)
+
+// 5. Data Quality & Discretionary Governance KPIs
+Discretionary Net Spend =
+CALCULATE (
+    [Net Spend],
+    DIM_CATEGORY[is_discretionary] = "Y"
+)
+
+Discretionary Share % =
+DIVIDE ( [Discretionary Net Spend], [Net Spend], 0 )
+
+Uncategorised Txn Count =
+CALCULATE (
+    COUNTROWS ( FACT_TRANSACTIONS ),
+    FACT_TRANSACTIONS[is_uncategorised] = "Y"
+)
+
+Uncategorised Rate % =
+DIVIDE ( [Uncategorised Txn Count], [Transaction Count], 0 )
+
+Month-End Boundary Count =
+CALCULATE (
+    COUNTROWS ( FACT_TRANSACTIONS ),
+    FACT_TRANSACTIONS[is_month_end_boundary] = "Y"
+)

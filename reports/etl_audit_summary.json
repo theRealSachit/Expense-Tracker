@@ -1,0 +1,23 @@
+{
+  "raw_row_count": 721,
+  "exact_duplicates_removed": 18,
+  "dedup_row_count": 703,
+  "raw_sum_including_dups": 65047.43,
+  "dedup_source_net_total": 64294.68,
+  "fact_target_net_total": 64294.68,
+  "overall_reconciliation_variance": 0.0,
+  "total_gross_spend": 65639.47,
+  "total_refunds": 1344.79,
+  "refund_count": 26,
+  "uncategorised_count": 26,
+  "uncategorised_pct": 3.7,
+  "month_end_boundary_count": 49,
+  "cross_month_settlement_count": 43,
+  "categorisation_method_breakdown": {
+    "RULE_KEYWORD": 402,
+    "REGEX_PATTERN": 159,
+    "RULE_EXACT": 86,
+    "FUZZY_MATCH": 30,
+    "UNCAT_FALLBACK": 26
+  }
+}

@@ -1,0 +1,36 @@
+merchant_key,merchant_clean,subcategory_name,is_recurring_merchant
+1,AMC Theatres,Movies & Events,N
+2,Airbnb,Lodging,N
+3,Amazon,Online Marketplace,N
+4,Apple Store,Electronics,N
+5,Blue Bottle Coffee,Coffee Shops,N
+6,CVS Pharmacy,Pharmacy,N
+7,Chipotle,Fast Casual,N
+8,City Water Utility,Water & Gas,Y
+9,Comcast Xfinity,Internet & Cable,Y
+10,ConEdison Electric,Electricity,Y
+11,Costco Wholesale,Wholesale Club,N
+12,Delta Air Lines,Airfare,N
+13,DoorDash,Food Delivery,N
+14,Equinox Gym,Fitness Membership,Y
+15,Lyft,Rideshare,N
+16,Marriott Hotels,Lodging,N
+17,Metro Transit,Public Transit,N
+18,Netflix,Streaming,Y
+19,Nike,Apparel,N
+20,Nobu Bistro,Restaurants,N
+21,Oakwood Apartments Rent,Monthly Rent,Y
+22,One Medical,Medical Clinic,N
+23,OpenAI / Cloud,Software SaaS,Y
+24,Safeway,Supermarkets,N
+25,Shell Gas Station,Fuel,N
+26,Spotify,Music Streaming,Y
+27,Starbucks,Coffee Shops,N
+28,Sweetgreen,Fast Casual,N
+29,Target,Department Store,N
+30,Trader Joe's,Supermarkets,N
+31,Uber,Rideshare,N
+32,Unidentified Merchant,Pending Review,N
+33,Uniqlo,Apparel,N
+34,Verizon Wireless,Mobile Phone,Y
+35,Whole Foods Market,Supermarkets,N

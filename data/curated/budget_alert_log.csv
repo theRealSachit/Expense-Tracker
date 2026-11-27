@@ -1,0 +1,121 @@
+alert_id,year_month,category_key,category_name,parent_group,gross_spend,refund_total,net_spend,budget_amount,utilization_pct,variance_amount,alert_status,alert_message
+1,2025-01,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-01 reached 100.0% of budget
+2,2025-01,2,Groceries,Essential Variable,904.32,0.0,904.32,950.0,95.19,-45.68,WARNING,WARNING: Groceries in 2025-01 reached 95.2% of budget
+3,2025-01,3,Dining & Coffee,Discretionary,362.62,0.0,362.62,530.0,68.42,-167.38,OK,OK: Dining & Coffee within budget (68.4%)
+4,2025-01,4,Transportation,Essential Variable,266.64,0.0,266.64,330.0,80.8,-63.36,WARNING,WARNING: Transportation in 2025-01 reached 80.8% of budget
+5,2025-01,5,Utilities & Bills,Essential Fixed,267.37,0.0,267.37,295.0,90.63,-27.63,WARNING,WARNING: Utilities & Bills in 2025-01 reached 90.6% of budget
+6,2025-01,6,Shopping & Retail,Discretionary,676.65,57.13,619.52,650.0,95.31,-30.48,WARNING,WARNING: Shopping & Retail in 2025-01 reached 95.3% of budget
+7,2025-01,7,Healthcare & Fitness,Essential Variable,192.63,0.0,192.63,275.0,70.05,-82.37,OK,OK: Healthcare & Fitness within budget (70.0%)
+8,2025-01,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+9,2025-01,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+10,2025-01,10,Uncategorised,Review Required,105.11,0.0,105.11,110.0,95.55,-4.89,WARNING,WARNING: Uncategorised in 2025-01 reached 95.5% of budget
+11,2025-02,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-02 reached 100.0% of budget
+12,2025-02,2,Groceries,Essential Variable,1079.48,0.0,1079.48,950.0,113.63,129.48,BREACH,"BUDGET BREACH: Groceries in 2025-02 spent $1,079.48 vs $950.00 limit (113.6%)"
+13,2025-02,3,Dining & Coffee,Discretionary,650.43,0.0,650.43,530.0,122.72,120.43,BREACH,BUDGET BREACH: Dining & Coffee in 2025-02 spent $650.43 vs $530.00 limit (122.7%)
+14,2025-02,4,Transportation,Essential Variable,201.96,0.0,201.96,330.0,61.2,-128.04,OK,OK: Transportation within budget (61.2%)
+15,2025-02,5,Utilities & Bills,Essential Fixed,272.73,0.0,272.73,295.0,92.45,-22.27,WARNING,WARNING: Utilities & Bills in 2025-02 reached 92.5% of budget
+16,2025-02,6,Shopping & Retail,Discretionary,461.55,90.94,370.61,650.0,57.02,-279.39,OK,OK: Shopping & Retail within budget (57.0%)
+17,2025-02,7,Healthcare & Fitness,Essential Variable,243.98,0.0,243.98,275.0,88.72,-31.02,WARNING,WARNING: Healthcare & Fitness in 2025-02 reached 88.7% of budget
+18,2025-02,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+19,2025-02,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+20,2025-02,10,Uncategorised,Review Required,73.8,0.0,73.8,110.0,67.09,-36.2,OK,OK: Uncategorised within budget (67.1%)
+21,2025-03,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-03 reached 100.0% of budget
+22,2025-03,2,Groceries,Essential Variable,730.17,0.0,730.17,950.0,76.86,-219.83,OK,OK: Groceries within budget (76.9%)
+23,2025-03,3,Dining & Coffee,Discretionary,370.4,0.0,370.4,530.0,69.89,-159.6,OK,OK: Dining & Coffee within budget (69.9%)
+24,2025-03,4,Transportation,Essential Variable,318.55,0.0,318.55,330.0,96.53,-11.45,WARNING,WARNING: Transportation in 2025-03 reached 96.5% of budget
+25,2025-03,5,Utilities & Bills,Essential Fixed,282.19,0.0,282.19,295.0,95.66,-12.81,WARNING,WARNING: Utilities & Bills in 2025-03 reached 95.7% of budget
+26,2025-03,6,Shopping & Retail,Discretionary,794.78,128.04,666.74,650.0,102.58,16.74,BREACH,BUDGET BREACH: Shopping & Retail in 2025-03 spent $666.74 vs $650.00 limit (102.6%)
+27,2025-03,7,Healthcare & Fitness,Essential Variable,232.82,0.0,232.82,275.0,84.66,-42.18,WARNING,WARNING: Healthcare & Fitness in 2025-03 reached 84.7% of budget
+28,2025-03,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+29,2025-03,9,Travel,Discretionary,342.06,0.0,342.06,450.0,76.01,-107.94,OK,OK: Travel within budget (76.0%)
+30,2025-03,10,Uncategorised,Review Required,81.36,0.0,81.36,110.0,73.96,-28.64,OK,OK: Uncategorised within budget (74.0%)
+31,2025-04,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-04 reached 100.0% of budget
+32,2025-04,2,Groceries,Essential Variable,862.23,0.0,862.23,950.0,90.76,-87.77,WARNING,WARNING: Groceries in 2025-04 reached 90.8% of budget
+33,2025-04,3,Dining & Coffee,Discretionary,352.56,0.0,352.56,530.0,66.52,-177.44,OK,OK: Dining & Coffee within budget (66.5%)
+34,2025-04,4,Transportation,Essential Variable,229.27,0.0,229.27,330.0,69.48,-100.73,OK,OK: Transportation within budget (69.5%)
+35,2025-04,5,Utilities & Bills,Essential Fixed,276.49,0.0,276.49,295.0,93.73,-18.51,WARNING,WARNING: Utilities & Bills in 2025-04 reached 93.7% of budget
+36,2025-04,6,Shopping & Retail,Discretionary,669.24,73.24,596.0,650.0,91.69,-54.0,WARNING,WARNING: Shopping & Retail in 2025-04 reached 91.7% of budget
+37,2025-04,7,Healthcare & Fitness,Essential Variable,337.94,0.0,337.94,275.0,122.89,62.94,BREACH,BUDGET BREACH: Healthcare & Fitness in 2025-04 spent $337.94 vs $275.00 limit (122.9%)
+38,2025-04,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+39,2025-04,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+40,2025-04,10,Uncategorised,Review Required,50.15,0.0,50.15,110.0,45.59,-59.85,OK,OK: Uncategorised within budget (45.6%)
+41,2025-05,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-05 reached 100.0% of budget
+42,2025-05,2,Groceries,Essential Variable,1097.55,0.0,1097.55,950.0,115.53,147.55,BREACH,"BUDGET BREACH: Groceries in 2025-05 spent $1,097.55 vs $950.00 limit (115.5%)"
+43,2025-05,3,Dining & Coffee,Discretionary,1045.02,0.0,1045.02,530.0,197.17,515.02,BREACH,"BUDGET BREACH: Dining & Coffee in 2025-05 spent $1,045.02 vs $530.00 limit (197.2%)"
+44,2025-05,4,Transportation,Essential Variable,357.98,0.0,357.98,330.0,108.48,27.98,BREACH,BUDGET BREACH: Transportation in 2025-05 spent $357.98 vs $330.00 limit (108.5%)
+45,2025-05,5,Utilities & Bills,Essential Fixed,287.12,0.0,287.12,295.0,97.33,-7.88,WARNING,WARNING: Utilities & Bills in 2025-05 reached 97.3% of budget
+46,2025-05,6,Shopping & Retail,Discretionary,454.32,70.31,384.01,650.0,59.08,-265.99,OK,OK: Shopping & Retail within budget (59.1%)
+47,2025-05,7,Healthcare & Fitness,Essential Variable,202.97,0.0,202.97,275.0,73.81,-72.03,OK,OK: Healthcare & Fitness within budget (73.8%)
+48,2025-05,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+49,2025-05,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+50,2025-05,10,Uncategorised,Review Required,84.74,0.0,84.74,110.0,77.04,-25.26,OK,OK: Uncategorised within budget (77.0%)
+51,2025-06,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-06 reached 100.0% of budget
+52,2025-06,2,Groceries,Essential Variable,927.79,0.0,927.79,950.0,97.66,-22.21,WARNING,WARNING: Groceries in 2025-06 reached 97.7% of budget
+53,2025-06,3,Dining & Coffee,Discretionary,358.01,0.0,358.01,530.0,67.55,-171.99,OK,OK: Dining & Coffee within budget (67.5%)
+54,2025-06,4,Transportation,Essential Variable,288.88,0.0,288.88,330.0,87.54,-41.12,WARNING,WARNING: Transportation in 2025-06 reached 87.5% of budget
+55,2025-06,5,Utilities & Bills,Essential Fixed,272.88,0.0,272.88,295.0,92.5,-22.12,WARNING,WARNING: Utilities & Bills in 2025-06 reached 92.5% of budget
+56,2025-06,6,Shopping & Retail,Discretionary,559.83,99.2,460.63,650.0,70.87,-189.37,OK,OK: Shopping & Retail within budget (70.9%)
+57,2025-06,7,Healthcare & Fitness,Essential Variable,175.72,0.0,175.72,275.0,63.9,-99.28,OK,OK: Healthcare & Fitness within budget (63.9%)
+58,2025-06,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+59,2025-06,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+60,2025-06,10,Uncategorised,Review Required,59.58,0.0,59.58,110.0,54.16,-50.42,OK,OK: Uncategorised within budget (54.2%)
+61,2025-07,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-07 reached 100.0% of budget
+62,2025-07,2,Groceries,Essential Variable,577.64,0.0,577.64,950.0,60.8,-372.36,OK,OK: Groceries within budget (60.8%)
+63,2025-07,3,Dining & Coffee,Discretionary,446.7,0.0,446.7,530.0,84.28,-83.3,WARNING,WARNING: Dining & Coffee in 2025-07 reached 84.3% of budget
+64,2025-07,4,Transportation,Essential Variable,301.23,0.0,301.23,330.0,91.28,-28.77,WARNING,WARNING: Transportation in 2025-07 reached 91.3% of budget
+65,2025-07,5,Utilities & Bills,Essential Fixed,353.62,0.0,353.62,295.0,119.87,58.62,BREACH,BUDGET BREACH: Utilities & Bills in 2025-07 spent $353.62 vs $295.00 limit (119.9%)
+66,2025-07,6,Shopping & Retail,Discretionary,407.53,94.36,313.17,650.0,48.18,-336.83,OK,OK: Shopping & Retail within budget (48.2%)
+67,2025-07,7,Healthcare & Fitness,Essential Variable,373.08,0.0,373.08,275.0,135.67,98.08,BREACH,BUDGET BREACH: Healthcare & Fitness in 2025-07 spent $373.08 vs $275.00 limit (135.7%)
+68,2025-07,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+69,2025-07,9,Travel,Discretionary,752.87,121.39,631.48,450.0,140.33,181.48,BREACH,BUDGET BREACH: Travel in 2025-07 spent $631.48 vs $450.00 limit (140.3%)
+70,2025-07,10,Uncategorised,Review Required,93.97,0.0,93.97,110.0,85.43,-16.03,WARNING,WARNING: Uncategorised in 2025-07 reached 85.4% of budget
+71,2025-08,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-08 reached 100.0% of budget
+72,2025-08,2,Groceries,Essential Variable,1067.97,0.0,1067.97,950.0,112.42,117.97,BREACH,"BUDGET BREACH: Groceries in 2025-08 spent $1,067.97 vs $950.00 limit (112.4%)"
+73,2025-08,3,Dining & Coffee,Discretionary,470.97,0.0,470.97,530.0,88.86,-59.03,WARNING,WARNING: Dining & Coffee in 2025-08 reached 88.9% of budget
+74,2025-08,4,Transportation,Essential Variable,308.61,0.0,308.61,330.0,93.52,-21.39,WARNING,WARNING: Transportation in 2025-08 reached 93.5% of budget
+75,2025-08,5,Utilities & Bills,Essential Fixed,344.4,0.0,344.4,295.0,116.75,49.4,BREACH,BUDGET BREACH: Utilities & Bills in 2025-08 spent $344.40 vs $295.00 limit (116.8%)
+76,2025-08,6,Shopping & Retail,Discretionary,754.02,116.34,637.68,650.0,98.1,-12.32,WARNING,WARNING: Shopping & Retail in 2025-08 reached 98.1% of budget
+77,2025-08,7,Healthcare & Fitness,Essential Variable,236.01,0.0,236.01,275.0,85.82,-38.99,WARNING,WARNING: Healthcare & Fitness in 2025-08 reached 85.8% of budget
+78,2025-08,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+79,2025-08,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+80,2025-08,10,Uncategorised,Review Required,90.25,0.0,90.25,110.0,82.05,-19.75,WARNING,WARNING: Uncategorised in 2025-08 reached 82.0% of budget
+81,2025-09,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-09 reached 100.0% of budget
+82,2025-09,2,Groceries,Essential Variable,741.81,0.0,741.81,950.0,78.09,-208.19,OK,OK: Groceries within budget (78.1%)
+83,2025-09,3,Dining & Coffee,Discretionary,521.38,0.0,521.38,530.0,98.37,-8.62,WARNING,WARNING: Dining & Coffee in 2025-09 reached 98.4% of budget
+84,2025-09,4,Transportation,Essential Variable,246.25,0.0,246.25,330.0,74.62,-83.75,OK,OK: Transportation within budget (74.6%)
+85,2025-09,5,Utilities & Bills,Essential Fixed,275.6,0.0,275.6,295.0,93.42,-19.4,WARNING,WARNING: Utilities & Bills in 2025-09 reached 93.4% of budget
+86,2025-09,6,Shopping & Retail,Discretionary,459.73,85.75,373.98,650.0,57.54,-276.02,OK,OK: Shopping & Retail within budget (57.5%)
+87,2025-09,7,Healthcare & Fitness,Essential Variable,203.34,0.0,203.34,275.0,73.94,-71.66,OK,OK: Healthcare & Fitness within budget (73.9%)
+88,2025-09,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+89,2025-09,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+90,2025-09,10,Uncategorised,Review Required,91.98,0.0,91.98,110.0,83.62,-18.02,WARNING,WARNING: Uncategorised in 2025-09 reached 83.6% of budget
+91,2025-10,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-10 reached 100.0% of budget
+92,2025-10,2,Groceries,Essential Variable,618.0,0.0,618.0,950.0,65.05,-332.0,OK,OK: Groceries within budget (65.0%)
+93,2025-10,3,Dining & Coffee,Discretionary,365.47,0.0,365.47,530.0,68.96,-164.53,OK,OK: Dining & Coffee within budget (69.0%)
+94,2025-10,4,Transportation,Essential Variable,262.04,0.0,262.04,330.0,79.41,-67.96,OK,OK: Transportation within budget (79.4%)
+95,2025-10,5,Utilities & Bills,Essential Fixed,278.57,0.0,278.57,295.0,94.43,-16.43,WARNING,WARNING: Utilities & Bills in 2025-10 reached 94.4% of budget
+96,2025-10,6,Shopping & Retail,Discretionary,910.0,107.77,802.23,650.0,123.42,152.23,BREACH,BUDGET BREACH: Shopping & Retail in 2025-10 spent $802.23 vs $650.00 limit (123.4%)
+97,2025-10,7,Healthcare & Fitness,Essential Variable,425.42,0.0,425.42,275.0,154.7,150.42,BREACH,BUDGET BREACH: Healthcare & Fitness in 2025-10 spent $425.42 vs $275.00 limit (154.7%)
+98,2025-10,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+99,2025-10,9,Travel,Discretionary,178.4,0.0,178.4,450.0,39.64,-271.6,OK,OK: Travel within budget (39.6%)
+100,2025-10,10,Uncategorised,Review Required,107.03,0.0,107.03,110.0,97.3,-2.97,WARNING,WARNING: Uncategorised in 2025-10 reached 97.3% of budget
+101,2025-11,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-11 reached 100.0% of budget
+102,2025-11,2,Groceries,Essential Variable,1124.25,0.0,1124.25,950.0,118.34,174.25,BREACH,"BUDGET BREACH: Groceries in 2025-11 spent $1,124.25 vs $950.00 limit (118.3%)"
+103,2025-11,3,Dining & Coffee,Discretionary,459.08,0.0,459.08,530.0,86.62,-70.92,WARNING,WARNING: Dining & Coffee in 2025-11 reached 86.6% of budget
+104,2025-11,4,Transportation,Essential Variable,325.7,0.0,325.7,330.0,98.7,-4.3,WARNING,WARNING: Transportation in 2025-11 reached 98.7% of budget
+105,2025-11,5,Utilities & Bills,Essential Fixed,266.84,0.0,266.84,295.0,90.45,-28.16,WARNING,WARNING: Utilities & Bills in 2025-11 reached 90.5% of budget
+106,2025-11,6,Shopping & Retail,Discretionary,1146.73,103.25,1043.48,650.0,160.54,393.48,BREACH,"BUDGET BREACH: Shopping & Retail in 2025-11 spent $1,043.48 vs $650.00 limit (160.5%)"
+107,2025-11,7,Healthcare & Fitness,Essential Variable,284.77,0.0,284.77,275.0,103.55,9.77,BREACH,BUDGET BREACH: Healthcare & Fitness in 2025-11 spent $284.77 vs $275.00 limit (103.5%)
+108,2025-11,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+109,2025-11,9,Travel,Discretionary,0.0,0.0,0.0,450.0,0.0,-450.0,OK,OK: Travel within budget (0.0%)
+110,2025-11,10,Uncategorised,Review Required,122.49,0.0,122.49,110.0,111.35,12.49,BREACH,BUDGET BREACH: Uncategorised in 2025-11 spent $122.49 vs $110.00 limit (111.3%)
+111,2025-12,1,Housing & Rent,Essential Fixed,2200.0,0.0,2200.0,2200.0,100.0,0.0,WARNING,WARNING: Housing & Rent in 2025-12 reached 100.0% of budget
+112,2025-12,2,Groceries,Essential Variable,1086.09,0.0,1086.09,950.0,114.33,136.09,BREACH,"BUDGET BREACH: Groceries in 2025-12 spent $1,086.09 vs $950.00 limit (114.3%)"
+113,2025-12,3,Dining & Coffee,Discretionary,613.86,0.0,613.86,530.0,115.82,83.86,BREACH,BUDGET BREACH: Dining & Coffee in 2025-12 spent $613.86 vs $530.00 limit (115.8%)
+114,2025-12,4,Transportation,Essential Variable,402.8,0.0,402.8,330.0,122.06,72.8,BREACH,BUDGET BREACH: Transportation in 2025-12 spent $402.80 vs $330.00 limit (122.1%)
+115,2025-12,5,Utilities & Bills,Essential Fixed,281.58,0.0,281.58,295.0,95.45,-13.42,WARNING,WARNING: Utilities & Bills in 2025-12 reached 95.5% of budget
+116,2025-12,6,Shopping & Retail,Discretionary,1311.52,69.71,1241.81,650.0,191.05,591.81,BREACH,"BUDGET BREACH: Shopping & Retail in 2025-12 spent $1,241.81 vs $650.00 limit (191.1%)"
+117,2025-12,7,Healthcare & Fitness,Essential Variable,151.65,0.0,151.65,275.0,55.15,-123.35,OK,OK: Healthcare & Fitness within budget (55.1%)
+118,2025-12,8,Entertainment & Subscriptions,Discretionary,51.98,0.0,51.98,140.0,37.13,-88.02,OK,OK: Entertainment & Subscriptions within budget (37.1%)
+119,2025-12,9,Travel,Discretionary,820.14,127.36,692.78,450.0,153.95,242.78,BREACH,BUDGET BREACH: Travel in 2025-12 spent $692.78 vs $450.00 limit (153.9%)
+120,2025-12,10,Uncategorised,Review Required,92.45,0.0,92.45,110.0,84.05,-17.55,WARNING,WARNING: Uncategorised in 2025-12 reached 84.0% of budget
